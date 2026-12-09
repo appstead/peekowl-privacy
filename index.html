@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeekOwl privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+  h1 { line-height: 1.2; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #8884; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  code { font-size: .9em; }
+  nav { margin-bottom: 1.5rem; }
+</style>
+</head>
+<body>
+<nav><strong>English</strong> · <a href="uk.html">Українська</a></nav>
+<h1>PeekOwl privacy policy</h1>
+<p>Last updated: 2026-12-09.</p>
+<h2>What the app does</h2>
+<p>PeekOwl reacts when the phone it is installed on is unlocked. Depending on the mode the owner chooses it
+records the time of the unlock, sounds an alarm, or takes a photo with the front camera of whoever unlocked
+the phone and asks for the app's own PIN.</p>
+<p>Photo mode takes the picture without a preview or a sound. The app explains this on the setup screen before
+it asks for any permission, and shows a notification while protection is on. PeekOwl is meant for a phone
+you own; do not use it to watch another person's phone.</p>
+<h2>What it stores</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Where</th>
+<th>Kept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time and mode of each unlock</td>
+<td>App-private database on the phone</td>
+<td>Until the owner clears the log</td>
+</tr>
+<tr>
+<td>Front-camera photos</td>
+<td>App-private storage on the phone</td>
+<td>Until the owner deletes them with the app PIN, or until they are among the oldest once all photos exceed 500 MB</td>
+</tr>
+<tr>
+<td>Settings and a salted PBKDF2 hash of the PIN</td>
+<td>App-private preferences on the phone</td>
+<td>Until the app is removed</td>
+</tr>
+</tbody>
+</table>
+<p>The PIN itself is never stored.</p>
+<h2>What leaves the phone</h2>
+<p>Nothing, by itself. The app has no internet permission, no analytics, no advertising and no account, and
+the developer receives no data. Backups and device-to-device transfer exclude all app data. A photo leaves
+the phone only when the owner taps "Share" and picks where to send it; after that, the receiving app's own
+policy applies.</p>
+<h2>Permissions</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Camera</td>
+<td>Photo mode: the photo after an unlock</td>
+</tr>
+<tr>
+<td>Display over other apps</td>
+<td>Opening the PIN screen right after an unlock</td>
+</tr>
+<tr>
+<td>Notifications</td>
+<td>The status of protection and warnings when it cannot work</td>
+</tr>
+<tr>
+<td>Phone state (optional)</td>
+<td>Not covering a call that rings without sound</td>
+</tr>
+<tr>
+<td>Biometrics (optional)</td>
+<td>A fingerprint instead of the PIN to open the app</td>
+</tr>
+<tr>
+<td>Run at startup, foreground service</td>
+<td>Hearing unlocks after a restart</td>
+</tr>
+<tr>
+<td>Keep awake</td>
+<td>A delayed alarm sounds on time even if the screen is switched off</td>
+</tr>
+</tbody>
+</table>
+<h2>Deleting data</h2>
+<p>Deleting a photo or clearing the log takes the app PIN. Above 500 MB of photos the app also removes the
+oldest ones, but only those taken before the owner's last visit; a photo the owner has not yet had the chance
+to see is never removed this way. Removing the app, or "Clear data" in Android
+settings, deletes everything it stored. The app cannot prevent this, and a forgotten PIN cannot be
+recovered.</p>
+<h2>Children</h2>
+<p>PeekOwl is not designed for children and is rated for adults.</p>
+<h2>Changes</h2>
+<p>A new version of this policy is published at the same address with a new date at the top.</p>
+<h2>Contact</h2>
+<p>appstead.dev@gmail.com</p>
+</body>
+</html>
